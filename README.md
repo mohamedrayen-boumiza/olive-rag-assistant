@@ -58,7 +58,7 @@ Tous les paramètres sont centralisés dans [`src/config.py`](src/config.py).
 Prérequis : **Python 3.10 ou plus récent**, une clé API Groq gratuite ([console.groq.com/keys](https://console.groq.com/keys)).
 
 ```bash
-git clone <URL_DU_DEPOT>
+git clone https://github.com/mohamedrayen-boumiza/olive-rag-assistant.git
 cd olive-rag-assistant
 
 python -m venv .venv
