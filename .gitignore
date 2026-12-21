@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Index vectoriel (reconstruit avec scripts/ingest.py)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
